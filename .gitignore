@@ -1,0 +1,16 @@
+mobile_app/ios/
+mobile_app/android/
+mobile_app/windows/
+mobile_app/macos/
+mobile_app/linux/
+mobile_app/web/
+mobile_app/build/
+mobile_app/.dart_tool/
+mobile_app/.flutter-plugins
+mobile_app/.flutter-plugins-dependencies
+mobile_app/.pub-cache/
+mobile_app/.pub/
+mobile_app/.metadata
+mobile_app/pubspec.lock
+node_modules/
+backend/node_modules/
